@@ -1,0 +1,26 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Model caches
+.cache/
+cache/
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+data/sample.pdf
